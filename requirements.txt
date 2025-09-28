@@ -1,0 +1,7 @@
+PyQt5
+openai-whisper
+pyaudio
+numpy
+torch
+g
+googletrans
